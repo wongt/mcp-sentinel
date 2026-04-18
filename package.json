@@ -1,0 +1,15 @@
+{
+  "name": "mcp-sentinel",
+  "version": "1.0.0",
+  "description": "Meta MCP server for homelab infrastructure health checks",
+  "main": "index.js",
+  "type": "module",
+  "bin": { "mcp-sentinel": "./index.js" },
+  "scripts": { "start": "node index.js" },
+  "keywords": ["mcp", "homelab", "health-check", "infrastructure", "modelcontextprotocol"],
+  "author": "twong",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/wongt/mcp-sentinel.git" },
+  "dependencies": { "@modelcontextprotocol/sdk": "^1.12.1" },
+  "engines": { "node": ">=18.0.0" }
+}
